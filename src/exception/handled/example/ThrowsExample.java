@@ -17,12 +17,12 @@ public class ThrowsExample {
             throw new IllegalAccessException("a is 40, it is checked exception");
         }
     }
-
     public static void main(String[] args) {
         try{
             ThrowsExample.demo();
         } catch (Exception e){
             System.out.println("Exception occurred : "+e.getMessage()+"---"+e.getClass());
         }
+        //add some lines
     }
 }

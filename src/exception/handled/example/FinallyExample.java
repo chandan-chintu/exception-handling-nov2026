@@ -5,6 +5,7 @@ public class FinallyExample {
         int a=10;
         int b=0;
         int res=0;
+        //add some lines
         try{
             System.out.println("inside try block before division operation occurs");
             res=a/b;
@@ -12,8 +13,8 @@ public class FinallyExample {
         } catch (ArithmeticException e){
             System.out.println("Exception occurred : "+e.getMessage()+"---"+e.getClass());
         }
-
         finally {
+            //add some lines
             System.out.println("finally always executes");
             System.out.println("a is : "+a);
             System.out.println("b is : "+b);
